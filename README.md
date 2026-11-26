@@ -43,6 +43,12 @@ I like competitive programming and fostering open source software development
 
 ## Featured Projects
 
+### AMD SFH Linux Driver & 2-in-1 Auto-Rotation Engine
+
+Reverse-engineered AMD Renoir MP2 BAR 2 hardware registers and developed kernel patches resolving a multi-year upstream 32-bit DMA truncation bug (MCE hardware corruption) and uninitialized HID report routing. Built an automated Wayland auto-rotation daemon syncing display transforms with 1:1 touch/stylus matrices. Submitted upstream to the Linux Kernel Mailing List (LKML).
+
+**C • Linux Kernel • Drivers • DKMS • Reverse Engineering • Wayland / Hyprland • Python**
+
 ### AI-Powered Visual Learning
 
 An interactive learning system that transforms academic problems into structured, animated visual explanations, followed by a grounded quiz and adaptive re-teaching when the learner makes a mistake.
