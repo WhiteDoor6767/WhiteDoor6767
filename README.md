@@ -72,4 +72,4 @@ A rule-based trading and backtesting system with automated data processing, stra
 
 ---
 
-> Build. Break. Understand. Repeat.
+> Adapt and Conquer.
