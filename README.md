@@ -49,11 +49,11 @@ Reverse-engineered AMD Renoir MP2 BAR 2 hardware registers and developed kernel 
 
 **C • Linux Kernel • Drivers • DKMS • Reverse Engineering • Wayland / Hyprland • Python**
 
-### AI-Powered Visual Learning
+### x64c — C++23 Optimizing Compiler & x86-64 JIT
 
-An interactive learning system that transforms academic problems into structured, animated visual explanations, followed by a grounded quiz and adaptive re-teaching when the learner makes a mistake.
+Built an optimizing compiler and native x86-64 backend from scratch in C++23 targeting the Linux System V AMD64 ABI. Implemented a zero-copy lexer, arena-allocated Pratt parser, two-pass semantic analyzer, basic-block TAC IR with fixpoint optimization (constant folding, copy propagation, CFG pruning, DCE), iterative bitset liveness, and Linear Scan register allocation with stack spilling. Supports both AOT ELF executables (PIE Intel assembly) and a hand-encoded `W^X` `mmap` JIT with `dlsym` C FFI, verified with 17 GoogleTest suites under ASan/UBSan and GCC `-O3`.
 
-**TypeScript • React • Gemini API • AI • Interactive Visualization**
+**C++23 • Compilers • x86-64 Assembly • JIT (mmap / W^X) • System V ABI • CMake • GoogleTest**
 
 ### Algorithmic Trading System
 
