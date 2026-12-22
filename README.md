@@ -43,19 +43,19 @@ I like competitive programming and fostering open source software development
 
 ## Featured Projects
 
-### AMD SFH Linux Driver & 2-in-1 Auto-Rotation Engine
+### </ins>AMD SFH Linux Driver & 2-in-1 Auto-Rotation Engine</ins>
 
 Reverse-engineered AMD Renoir MP2 BAR 2 hardware registers and developed kernel patches resolving a multi-year upstream 32-bit DMA truncation bug (MCE hardware corruption) and uninitialized HID report routing. Built an automated Wayland auto-rotation daemon syncing display transforms with 1:1 touch/stylus matrices. Submitted upstream to the Linux Kernel Mailing List (LKML).
 
 **C • Linux Kernel • Drivers • DKMS • Reverse Engineering • Wayland / Hyprland • Python**
 
-### x64c — C++23 Optimizing Compiler & x86-64 JIT
+### </ins>x64c — C++23 Optimizing Compiler & x86-64 JIT</ins>
 
 Built an optimizing compiler and native x86-64 backend from scratch in C++23 targeting the Linux System V AMD64 ABI. Implemented a zero-copy lexer, arena-allocated Pratt parser, two-pass semantic analyzer, basic-block TAC IR with fixpoint optimization (constant folding, copy propagation, CFG pruning, DCE), iterative bitset liveness, and Linear Scan register allocation with stack spilling. Supports both AOT ELF executables (PIE Intel assembly) and a hand-encoded `W^X` `mmap` JIT with `dlsym` C FFI, verified with 17 GoogleTest suites under ASan/UBSan and GCC `-O3`.
 
 **C++23 • Compilers • x86-64 Assembly • JIT (mmap / W^X) • System V ABI • CMake • GoogleTest**
 
-### Algorithmic Trading System
+### </ins>Algorithmic Trading System</ins>
 
 A rule-based trading and backtesting system with automated data processing, strategy evaluation, risk metrics, and visualization.
 
